@@ -136,6 +136,7 @@ Video link: To be added after recording and uploading the demonstration.
 - ## Google Colab Notebook
 - [requirements.txt](requirements.txt) — Required Python libraries.
 https://colab.research.google.com/drive/1E_jTLLuYJG57v3KYbGX__7oolF_YTjiU?usp=sharing
+[Watch our project demonstration](https://youtu.be/-cwjH2zU06w?si=KW0IlRcoK2XOu1Mw)
 
 
 
