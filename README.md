@@ -127,7 +127,7 @@ Through this project, we understood how weather, traffic and distance affect foo
 
 ## Project Demonstration Video
 
-Video link: To be added after recording and uploading the demonstration.
+Video link: https://youtu.be/-cwjH2zU06w?si=KW0IlRcoK2XOu1Mw
 
 ## Project Files
 
