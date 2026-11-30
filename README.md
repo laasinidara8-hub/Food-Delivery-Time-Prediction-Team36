@@ -132,9 +132,10 @@ Video link: To be added after recording and uploading the demonstration.
 ## Project Files
 
 - [fooddeliveryTimepredictions_36.ipynb](fooddeliveryTimepredictions_36.ipynb) — Complete code, graphs and experimental results.
-- Final project report — To be added after completion.
+- Final project report — Team36_Final_Project_Report.pdf
 - ## Google Colab Notebook
-
+- [requirements.txt](requirements.txt) — Required Python libraries.
+https://colab.research.google.com/drive/1E_jTLLuYJG57v3KYbGX__7oolF_YTjiU?usp=sharing
 
 
 
